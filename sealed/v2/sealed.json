@@ -1,0 +1,34 @@
+{
+  "candidate_sha256": "3b1ae97064e48df1c6affafd16784f4a8d5a01d620a6e333731ee4abd6558867",
+  "files": {
+    "adapt_grid.py": "a3f865954f9d6f1030e33087e6cc4637803327ebce138b3df425ccbd3ed6e7cd",
+    "adapt_trials.py": "80bf734f2975c0b4b347fccffdc96c16400a7969e6aac396b4e592e336557852",
+    "adaptive.py": "b38f99f7add05b875f6d46f7484d83d56d59e154ccfe6d621f14ff9af7124d07",
+    "calibrate.py": "791f6ec592e0b5d4aab61e920d09bfd8a39bdeb05b511f7bcf23caf9ba3a507f",
+    "compose.py": "1877e4ad3b60ee64505206f6cbd7be5a01fd8d048f2f0e4101bbdb3f3068af95",
+    "holdout_v1.md": "dbd643b9617b9b21639af1d5259168469d6e24b74a2a4942392c17e28610c350",
+    "holdout_v2.md": "a47fb0fd6d1a6dda223035d008518420f4cfda71e0f1fabca88f5449394a4ca0",
+    "obstacles.py": "4b30afb0c506c40be0de5b6db7615ca7c9994fdd34a3daea332d05a865d88cbb",
+    "odometry.py": "57a37d1c35c4429fda3931e0be5b5c6b959ee7ed365c835574bde8ccd1d39a22",
+    "protocol.md": "61151018dc270da4e82ef83c674257aa275b9e4e904271844156ef56151deed5",
+    "rig.py": "75b1846929b11f43d206538b1add0f4d71500fba396726ae8e52dd7c6a896c81",
+    "seal2.py": "fbc89a86ae4f9d3880117b46f06038c84e5d2cc2b87ac78ce8203801487e033f",
+    "sealed/v1/candidate.onnx": "d02baacfd4a323ee822642a58820c049c850d374958de3bd72de54f23a0c1fb9",
+    "sealed/v1/parameters.json": "d79493b81531199e7f964da441265cd8a72f1f22bbed0ac0fae9ed044ff9ee14",
+    "second_test.py": "83c9f3a11b45ec28678c75eb28ebaa17ad46b0690f4854de18cdd320888f2aa3",
+    "sense.py": "09d6291fdca64c37d0dbb96912f18c4198576456f7fb56af289c763fe0be24c7",
+    "suite.py": "d16d29da4469cb7a73d9e448606a1e86b764992a57ed36a86ce3bb7ad82e2ef9",
+    "terrain_tests.py": "11084d580425ab4cadc222dc506c7e121dacda0c1f6c0b355897ab32e09edc00",
+    "v2.py": "853fde329296d3541ac40bc5a5603e307b8be48f28420fb2cf94eda7a197bfaa"
+  },
+  "generated_utc": "2026-12-25T16:02:45+00:00",
+  "parameters_sha256": "47a843dbf57d53e5397941ea068b4b1d7d0c157dc8f3a9abea242c7c34ad888d",
+  "purpose": "offline simulation only",
+  "source_sha256": "92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d",
+  "versions": {
+    "mujoco": "3.3.7",
+    "numpy": "2.1.3",
+    "onnx": "1.18.0",
+    "ort": "1.22.1"
+  }
+}

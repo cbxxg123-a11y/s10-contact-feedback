@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+store/py/
+store/sdk/
+store/wheels/
+reports/
+evidence/
+sealed/*/results/
+sealed/*/extra/
+sealed/*/grade/
+sealed/*/traces/
+sealed/*/graph.json
+.venv/

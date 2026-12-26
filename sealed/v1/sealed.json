@@ -1,0 +1,31 @@
+{
+  "candidate_sha256": "d02baacfd4a323ee822642a58820c049c850d374958de3bd72de54f23a0c1fb9",
+  "description": "Fixed gait, second/third harmonics, gyro correction, release taper",
+  "files": {
+    "coast.py": "d084193f0a207685405fd3e21ca92f9f88d10253398287e793dab4c189b064b8",
+    "compose.py": "1877e4ad3b60ee64505206f6cbd7be5a01fd8d048f2f0e4101bbdb3f3068af95",
+    "contender.py": "cae31a2805656927fafbab6bcdc86661ca129eaa9eeef7144f0b09c8fe80b1eb",
+    "draft.py": "426d175fc55735210c948040c953138320211ff3b66c7546077c53fd4eb1cbe4",
+    "endgait.py": "887e94b87fe5f37a12a390ab096e98205da074ef3784ec183be9b96eae34d91f",
+    "holdout_v1.md": "dbd643b9617b9b21639af1d5259168469d6e24b74a2a4942392c17e28610c350",
+    "obstacles.py": "4b30afb0c506c40be0de5b6db7615ca7c9994fdd34a3daea332d05a865d88cbb",
+    "orbit.py": "f44017835c9911f90736a000dc8efacd956d531f62bd05fe9950abe3441be252",
+    "probe_gait.py": "247a7a6fcb5da4b6b5dbd73c6db85201a6cc909a22bf5626c3fff749bfd0de68",
+    "protocol.md": "61151018dc270da4e82ef83c674257aa275b9e4e904271844156ef56151deed5",
+    "refine.py": "7dd2521e456a5602b7fcf27fa0c6a8cba9d8bf89529fea02460ebd68bc3a1dab",
+    "release_test.py": "1dc361f6b411b1ea9befef7cf06f4e17561d2f180aabb85ff754edcd9aba4760",
+    "rig.py": "75b1846929b11f43d206538b1add0f4d71500fba396726ae8e52dd7c6a896c81",
+    "select_flat.py": "d78f88dfdd3de3375a522be2d5d3de5dd9c4ba4aeaa81ba5d969ec584bcd0832",
+    "stance.py": "082fabde9452532c754e26a10f1edce9dec84e0aae29c9249afe349f70d268be"
+  },
+  "generated_utc": "2026-12-25T15:53:08+00:00",
+  "parameters_sha256": "d79493b81531199e7f964da441265cd8a72f1f22bbed0ac0fae9ed044ff9ee14",
+  "purpose": "offline simulation only",
+  "source_sha256": "92db62c118c4ebad3da8bfedb89691f8caae8803966b472b4ce541e1a32f2d0d",
+  "versions": {
+    "mujoco": "3.3.7",
+    "numpy": "2.1.3",
+    "onnx": "1.18.0",
+    "ort": "1.22.1"
+  }
+}

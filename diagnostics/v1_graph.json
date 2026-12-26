@@ -1,0 +1,37 @@
+{
+  "allocator": "CPUExecutionProvider",
+  "bytes": 828916,
+  "nodes": 479,
+  "opset": 18,
+  "original_ir": 10,
+  "original_tensors": 8,
+  "random_seed": 61073,
+  "sha": "d02baacfd4a323ee822642a58820c049c850d374958de3bd72de54f23a0c1fb9",
+  "tests": [
+    {
+      "modified": 352,
+      "native_idle": 384,
+      "native_large": 1024,
+      "native_tilt": 288,
+      "optimized_delta": 0.0,
+      "optimizer": "ORT_DISABLE_ALL"
+    },
+    {
+      "modified": 352,
+      "native_idle": 384,
+      "native_large": 1024,
+      "native_tilt": 288,
+      "optimized_delta": 0.0,
+      "optimizer": "ORT_ENABLE_EXTENDED"
+    },
+    {
+      "modified": 352,
+      "native_idle": 384,
+      "native_large": 1024,
+      "native_tilt": 288,
+      "optimized_delta": 0.0,
+      "optimizer": "ORT_ENABLE_ALL"
+    }
+  ],
+  "unchanged_core": 7
+}

@@ -1,0 +1,9 @@
+﻿scene,exact_positions,exact_actions
+bar_50,True,True
+flat,True,True
+ledge_25,True,True
+ledge_65,True,True
+ledge_95,True,True
+ramp_10,True,True
+ramp_5,True,True
+stairs_45,True,True

@@ -1,0 +1,32 @@
+{
+  "by_time": [
+    {
+      "direction": 6,
+      "falls": 0,
+      "onset": 0.0,
+      "pass_count": 6
+    },
+    {
+      "direction": 6,
+      "falls": 0,
+      "onset": 1.5,
+      "pass_count": 6
+    },
+    {
+      "direction": 6,
+      "falls": 0,
+      "onset": 3.0,
+      "pass_count": 6
+    },
+    {
+      "direction": 6,
+      "falls": 0,
+      "onset": 4.0,
+      "pass_count": 6
+    }
+  ],
+  "code": "05a2a718c47ce692f53c7129e90833555b5eda4025d2b67b9923d6e84360a7b7",
+  "idle_equal": 200,
+  "max_roundoff": 1.7881393432617188e-07,
+  "version": "v2"
+}
